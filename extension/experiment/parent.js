@@ -1,7 +1,5 @@
 "use strict";
 
-/* global ExtensionAPI, ChromeUtils, Services */
-
 const { ExtensionParent } = ChromeUtils.importESModule(
   "resource://gre/modules/ExtensionParent.sys.mjs"
 );
@@ -12,7 +10,7 @@ function osPidOf(windowGlobal) {
   }
   try {
     return windowGlobal.osPid ?? windowGlobal.domProcess?.osPid ?? null;
-  } catch (e) {
+  } catch {
     return null;
   }
 }

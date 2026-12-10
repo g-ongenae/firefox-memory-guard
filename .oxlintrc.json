@@ -1,0 +1,31 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "rules": {
+    "no-undef": "error"
+  },
+  "overrides": [
+    {
+      "files": ["extension/**/*.js"],
+      "env": {
+        "browser": true
+      },
+      "globals": {
+        "browser": "readonly"
+      }
+    },
+    {
+      "files": ["extension/experiment/parent.js"],
+      "globals": {
+        "ChromeUtils": "readonly",
+        "ExtensionAPI": "readonly",
+        "Services": "readonly"
+      }
+    },
+    {
+      "files": ["autoconfig/defaults/pref/autoconfig.js"],
+      "globals": {
+        "pref": "readonly"
+      }
+    }
+  ]
+}

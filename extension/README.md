@@ -14,7 +14,7 @@ The memory numbers come from `ChromeUtils.requestProcInfo()`, the same source as
 ## Why it needs a WebExtension Experiment
 
 The standard WebExtension APIs don't give per-tab memory in Firefox. The only accurate
-source is privileged, so this add-on includes a small *experiment API* (`experiment/`).
+source is privileged, so this add-on includes a small _experiment API_ (`experiment/`).
 Firefox loads experiment APIs only in **Developer Edition, Nightly, or ESR** (or unbranded
 builds). Regular release Firefox refuses to load them.
 
@@ -23,9 +23,9 @@ builds). Regular release Firefox refuses to load them.
 1. Use Firefox Developer Edition / Nightly / ESR.
 2. In `about:config`, set `extensions.experiments.enabled` to `true`.
 3. **Temporary install** (removed when Firefox restarts): open `about:debugging#/runtime/this-firefox`,
-   click *Load Temporary Add-on…*, then select `manifest.json`.
-4. **Permanent install**: also set `xpinstall.signatures.required` to `false`, then run
-   `cd firefox-memory-guard && zip -r ../memory-guard.xpi .` and open the `.xpi` in Firefox.
+   click _Load Temporary Add-on…_, then select `manifest.json`.
+4. **Permanent install**: also set `xpinstall.signatures.required` to `false`. From the repository root,
+   run `cd extension && zip -r ../memory-guard.xpi .` and open the `.xpi` in Firefox.
 
 ## Notes
 
