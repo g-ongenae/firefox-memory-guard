@@ -91,13 +91,19 @@ if (!window.__memoryGuardLoaded) {
       ]);
     });
 
-    const thresholdLabel = thresholdMB >= 1024 ? `${+(thresholdMB / 1024).toFixed(2)} GB` : `${thresholdMB} MB`;
+    const thresholdLabel =
+      thresholdMB >= 1024 ? `${+(thresholdMB / 1024).toFixed(2)} GB` : `${thresholdMB} MB`;
     root.append(
       el("style", { textContent: STYLE }),
       el("div", { className: "card", role: "alertdialog" }, [
         el("header", {}, [
           el("span", { textContent: "⚠ High memory usage" }),
-          el("button", { className: "x", textContent: "×", title: `Ignore for ${snoozeMinutes} min`, onclick: snoozeAll }),
+          el("button", {
+            className: "x",
+            textContent: "×",
+            title: `Ignore for ${snoozeMinutes} min`,
+            onclick: snoozeAll,
+          }),
         ]),
         el("div", {
           className: "intro",
@@ -105,7 +111,11 @@ if (!window.__memoryGuardLoaded) {
         }),
         ...rows,
         el("footer", {}, [
-          el("button", { className: "secondary", textContent: `Ignore for ${snoozeMinutes} min`, onclick: snoozeAll }),
+          el("button", {
+            className: "secondary",
+            textContent: `Ignore for ${snoozeMinutes} min`,
+            onclick: snoozeAll,
+          }),
         ]),
       ])
     );

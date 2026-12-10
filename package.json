@@ -1,0 +1,13 @@
+{
+  "name": "firefox-memory-guard",
+  "private": true,
+  "scripts": {
+    "lint": "node --check < autoconfig/mozilla.cfg && oxlint --deny-warnings",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "0.79.0",
+    "oxlint": "1.94.0"
+  }
+}

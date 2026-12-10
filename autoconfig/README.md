@@ -3,11 +3,11 @@
 Shows a warning bar at the top of a page when its content process uses more than **1 GB**.
 The memory figures are the same ones `about:processes` shows.
 
-- **On the heavy tab:** "This page is using X GB…" with *Unload page*, *Close tab* and *Ignore for 10 min*.
+- **On the heavy tab:** "This page is using X GB…" with _Unload page_, _Close tab_ and _Ignore for 10 min_.
 - **On the tab you're viewing**, when the heavy tab is in the background: "Background tab using too much
-  memory: …" with *Unload it/them*, *Show* and *Ignore for 10 min*.
+  memory: …" with _Unload it/them_, _Show_ and _Ignore for 10 min_.
 
-*Unload* discards the tab. It stays in the tab bar and reloads when you click it.
+_Unload_ discards the tab. It stays in the tab bar and reloads when you click it.
 
 ## Install / uninstall
 
@@ -20,12 +20,12 @@ Firefox updates may delete these files. If the warnings stop appearing after an 
 
 ## Settings (about:config, optional)
 
-| Pref | Type | Default |
-|---|---|---|
-| `memoryguard.thresholdMB` | number | 1024 |
-| `memoryguard.pollSeconds` | number | 5 (applies after restart) |
-| `memoryguard.snoozeMinutes` | number | 10 |
-| `memoryguard.debug` | boolean | false: logs every check to the Browser Console (⌘⇧J) |
+| Pref                        | Type    | Default                                              |
+| --------------------------- | ------- | ---------------------------------------------------- |
+| `memoryguard.thresholdMB`   | number  | 1024                                                 |
+| `memoryguard.pollSeconds`   | number  | 5 (applies after restart)                            |
+| `memoryguard.snoozeMinutes` | number  | 10                                                   |
+| `memoryguard.debug`         | boolean | false: logs every check to the Browser Console (⌘⇧J) |
 
 ## How it works
 

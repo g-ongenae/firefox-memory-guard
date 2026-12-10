@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "arrowParens": "avoid",
+  "trailingComma": "es5",
+  "associations": [
+    {
+      "files": ["autoconfig/mozilla.cfg"],
+      "language": "javascript"
+    }
+  ]
+}

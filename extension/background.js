@@ -71,14 +71,14 @@ async function sendToTab(tabId, message) {
   try {
     await browser.tabs.sendMessage(tabId, message);
     return true;
-  } catch (e) {
+  } catch {
     // No content script yet (page loaded before the extension): inject it on demand.
   }
   try {
     await browser.tabs.executeScript(tabId, { file: "content.js" });
     await browser.tabs.sendMessage(tabId, message);
     return true;
-  } catch (e) {
+  } catch {
     return false; // about:, addons.mozilla.org, extension pages… cannot be scripted.
   }
 }
@@ -133,7 +133,7 @@ async function unloadTab(tabId) {
     try {
       await browser.tabs.discard(tabId);
       return;
-    } catch (e) {
+    } catch {
       // Fall through and replace the page instead.
     }
   }
