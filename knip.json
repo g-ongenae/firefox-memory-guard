@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "autoconfig/defaults/pref/autoconfig.js",
+    "extension/background.js",
+    "extension/content.js",
+    "extension/experiment/parent.js",
+    "extension/popup.js",
+    "extension/unloaded.js"
+  ]
+}
