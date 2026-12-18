@@ -4,9 +4,11 @@
   "scripts": {
     "lint": "node --check < autoconfig/mozilla.cfg && oxlint --deny-warnings",
     "fmt": "oxfmt",
-    "fmt:check": "oxfmt --check"
+    "fmt:check": "oxfmt --check",
+    "knip": "knip"
   },
   "devDependencies": {
+    "knip": "^6.56.2",
     "oxfmt": "0.79.0",
     "oxlint": "1.94.0"
   }
